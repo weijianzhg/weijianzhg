@@ -4,16 +4,18 @@ I’m an AI engineering manager at Marex in London. I have a PhD in applied math
 
 ## Games
 
-- **[Tidal](https://github.com/weijianzhg/tidal)** is a boating game you can play offline. Watch for humpbacks, sell shrimp or try to bring your catch home through a storm in 100 seconds.
+- **[Tidal](https://github.com/weijianzhg/tidal)** · **[Play free on itch.io](https://notesfromzero.itch.io/tidal)**
 
-  <a href="https://github.com/weijianzhg/tidal">
+  Take a shrimp boat out to watch humpbacks or try Storm Run. You have 100 seconds to get your catch back to South Quay.
+
+  <a href="https://notesfromzero.itch.io/tidal">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="assets/storm-run.jpg">
-      <img src="assets/storm-run.webp" width="512" alt="Storm Run in Tidal. A trawler rolls in heavy seas as lightning strikes behind the hills and a humpback breaches.">
+      <img src="assets/storm-run.webp" width="512" alt="Play Tidal on itch.io. In Storm Run, a trawler rolls in heavy seas as lightning strikes behind the hills and a humpback breaches.">
     </picture>
   </a>
 
-  [Download Tidal](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html) · [Full Storm Run video with sound (18s, MP4)](https://github.com/weijianzhg/tidal/releases/download/v1.2.0/Tidal-Storm-Run.mp4) · [Latest release](https://github.com/weijianzhg/tidal/releases/latest)
+  [Download for offline play](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html) · [Full Storm Run video with sound (18s, MP4)](https://github.com/weijianzhg/tidal/releases/download/v1.2.0/Tidal-Storm-Run.mp4) · [Latest release](https://github.com/weijianzhg/tidal/releases/latest)
 - **[Mini World](https://github.com/weijianzhg/mini-world)** lets kids explore a tiny planet as a person or an animal and hunt for colourful shapes.
 
 ## Try in your browser
