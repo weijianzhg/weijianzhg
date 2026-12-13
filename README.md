@@ -4,7 +4,8 @@ I’m an AI engineering manager at Marex in London. I have a PhD in applied math
 
 ## Games
 
-- **[Tidal](https://github.com/weijianzhg/tidal)** is a boating game you can play offline. Watch for humpbacks or try to earn £250 selling shrimp. [Download Tidal](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html)
+- **[Tidal](https://github.com/weijianzhg/tidal)** is a boating game you can play offline. Watch for humpbacks, sell shrimp or try to bring your catch home through a storm in 100 seconds.  
+  [Download Tidal](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html) · [Storm Run gameplay (18 seconds, MP4)](https://github.com/weijianzhg/tidal/releases/download/v1.2.0/Tidal-Storm-Run.mp4) · [Latest release](https://github.com/weijianzhg/tidal/releases/latest)
 - **[Mini World](https://github.com/weijianzhg/mini-world)** lets kids explore a tiny planet as a person or an animal and hunt for colourful shapes.
 
 ## Try in your browser
