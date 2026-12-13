@@ -1,13 +1,43 @@
 # Weijian Zhang
 
-I build practical AI systems and developer tools. I’m an AI Engineering Manager at Marex, with a PhD in applied mathematics.
+I’m an AI engineering manager at Marex in London. I have a PhD in applied maths.
 
-A few useful places to start:
+## Games
 
-- [Cut the filler from an academic paper](https://github.com/weijianzhg/paper-fluff-cutter)
-- [Summarise a YouTube video](https://github.com/weijianzhg/youtube-summariser)
-- [See an autonomous ML experiment loop](https://github.com/weijianzhg/autoresearch-classifier)
-- [Start an AI agent project on AWS](https://github.com/weijianzhg/bedrock-agent-blueprint)
+- **[Tidal](https://github.com/weijianzhg/tidal)** is a boating game you can play offline. Watch for humpbacks or try to earn £250 selling shrimp. [Download Tidal](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html)
+- **[Mini World](https://github.com/weijianzhg/mini-world)** lets kids explore a tiny planet as a person or an animal and hunt for colourful shapes.
 
-More about my work: [weijian.ai](https://weijian.ai)  
-Occasional notes: [Notes from Zero](https://notesfromzero.substack.com)
+## Try in your browser
+
+- **[Still Here](https://still-here-delta.vercel.app/)** counts the days you’ve lived and gives you a place to write about today. [Code](https://github.com/weijianzhg/still-here)
+- **[Latticework of Mental Models](https://weijian.ai/lattice-graph.html)** is a map of my essays. Click a dot to read about game theory, entropy or compound interest. [Code](https://github.com/weijianzhg/idea-lattice)
+
+## Reading and research
+
+- **[YouTube Summariser](https://github.com/weijianzhg/youtube-summariser)** turns a video into notes. Click a timestamp to jump back to that part.
+- **[Paper Fluff Cutter](https://github.com/weijianzhg/paper-fluff-cutter)** helps you judge what’s new in a paper and whether the evidence backs it up.
+- **[Research Tree](https://github.com/weijianzhg/research-tree)** keeps track of follow-up questions and the sources behind each answer.
+- **[Offline Knowledge](https://github.com/weijianzhg/offline-knowledge-mcp)** searches your own documents and a local copy of Wikipedia.
+
+<details>
+<summary><strong>More projects in writing, AI, finance and maths</strong></summary>
+
+#### Writing and audio
+
+[Transcribe an MP3](https://github.com/weijianzhg/audio-to-text) · [Proofread a Word document](https://github.com/weijianzhg/document-proofreader) · [Send a draft to Substack](https://github.com/weijianzhg/substack-draft)
+
+#### AI experiments
+
+[Train a prompt injection classifier](https://github.com/weijianzhg/autoresearch-classifier) · [Give an agent a workspace on AWS](https://github.com/weijianzhg/bedrock-agent-blueprint) · [Run three MCP examples](https://github.com/weijianzhg/mcp-2-0)
+
+#### Finance and funding
+
+[Research a list of companies](https://github.com/weijianzhg/company-research-agent) · [Compare company figures with research notes](https://github.com/weijianzhg/company-analysis-demo) · [Explore how agents vote on grants](https://github.com/weijianzhg/eve-transparent-fund)
+
+#### Maths and data
+
+[Polar decomposition in Julia](https://github.com/weijianzhg/PolarFact.jl) · [Networks that change over time](https://github.com/weijianzhg/EvolvingGraphDatasets)
+
+</details>
+
+[My website](https://weijian.ai/) · [Notes from Zero](https://notesfromzero.substack.com/)
