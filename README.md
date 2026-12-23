@@ -2,6 +2,10 @@
 
 I’m an AI engineering manager at Marex in London. I have a PhD in applied maths.
 
+## Market research
+
+- **[EdgeForager](https://github.com/weijianzhg/edgeforager)** is an open-source AI agent that watches markets and alerts you on Telegram when a move matches your rules. Each research card shows the evidence, the strongest counterargument and what to check next.
+
 ## Games
 
 - **[Tidal](https://github.com/weijianzhg/tidal)** · **[Play free on itch.io](https://notesfromzero.itch.io/tidal)**
