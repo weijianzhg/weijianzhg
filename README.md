@@ -2,9 +2,13 @@
 
 I’m an AI engineering manager at Marex in London. I have a PhD in applied maths.
 
+I write [Run the Thesis](https://runthethesis.substack.com/) on Substack, where I test investors’ assumptions about what AI can do and what it costs.
+
 ## Market research
 
 - **[EdgeForager](https://github.com/weijianzhg/edgeforager)** is an open-source AI agent that watches markets and alerts you on Telegram when a move matches your rules. Each research card shows the evidence, the strongest counterargument and what to check next.
+
+  I wrote about [where a solo trader can have an edge over a hedge fund](https://runthethesis.substack.com/p/the-brutally-honest-reality-of-the).
 
 ## Model training
 
@@ -12,21 +16,18 @@ I’m an AI engineering manager at Marex in London. I have a PhD in applied math
 
   Install with `npm install -g --ignore-scripts @tuned-tensor/cli` · [Setup guide](https://tunedtensor.com/docs/cli)
 
-## Games
+## [Tidal](https://github.com/weijianzhg/tidal)
 
-- **[Tidal](https://github.com/weijianzhg/tidal)** · **[Play free on itch.io](https://notesfromzero.itch.io/tidal)**
+Take a shrimp boat out to watch humpbacks or try Storm Run. You have 100 seconds to get your catch back to South Quay. **[Play free on itch.io](https://notesfromzero.itch.io/tidal)**
 
-  Take a shrimp boat out to watch humpbacks or try Storm Run. You have 100 seconds to get your catch back to South Quay.
+<a href="https://notesfromzero.itch.io/tidal">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/storm-run.jpg">
+    <img src="assets/storm-run.webp" width="512" alt="Play Tidal on itch.io. In Storm Run, a trawler rolls in heavy seas as lightning strikes behind the hills and a humpback breaches.">
+  </picture>
+</a>
 
-  <a href="https://notesfromzero.itch.io/tidal">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="assets/storm-run.jpg">
-      <img src="assets/storm-run.webp" width="512" alt="Play Tidal on itch.io. In Storm Run, a trawler rolls in heavy seas as lightning strikes behind the hills and a humpback breaches.">
-    </picture>
-  </a>
-
-  [Download for offline play](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html) · [Full Storm Run video with sound (18s, MP4)](https://github.com/weijianzhg/tidal/releases/download/v1.2.0/Tidal-Storm-Run.mp4) · [Latest release](https://github.com/weijianzhg/tidal/releases/latest)
-- **[Mini World](https://github.com/weijianzhg/mini-world)** lets kids explore a tiny planet as a person or an animal and hunt for colourful shapes.
+[Download for offline play](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html) · [Full Storm Run video with sound (18s, MP4)](https://github.com/weijianzhg/tidal/releases/download/v1.2.0/Tidal-Storm-Run.mp4) · [Latest release](https://github.com/weijianzhg/tidal/releases/latest)
 
 ## Try in your browser
 
