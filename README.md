@@ -6,6 +6,12 @@ I’m an AI engineering manager at Marex in London. I have a PhD in applied math
 
 - **[EdgeForager](https://github.com/weijianzhg/edgeforager)** is an open-source AI agent that watches markets and alerts you on Telegram when a move matches your rules. Each research card shows the evidence, the strongest counterargument and what to check next.
 
+## Model training
+
+- **[TT](https://github.com/tunedtensor/TT)** is an open-source command-line tool for fine-tuning and evaluating models on your own hardware. [Try it on a laptop](https://tunedtensor.com/docs/decision-models) by teaching a model which emails need a reply, then compare its decisions with the original model’s.
+
+  Install with `npm install -g --ignore-scripts @tuned-tensor/cli` · [Setup guide](https://tunedtensor.com/docs/cli)
+
 ## Games
 
 - **[Tidal](https://github.com/weijianzhg/tidal)** · **[Play free on itch.io](https://notesfromzero.itch.io/tidal)**
