@@ -8,8 +8,6 @@ I write [Run the Thesis](https://runthethesis.substack.com/) on Substack, where 
 
 - **[EdgeForager](https://github.com/weijianzhg/edgeforager)** is an open-source AI agent that watches markets and alerts you on Telegram when a move matches your rules. Each research card shows the evidence, the strongest counterargument and what to check next.
 
-  I wrote about [where a solo trader can have an edge over a hedge fund](https://runthethesis.substack.com/p/the-brutally-honest-reality-of-the).
-
 ## Model training
 
 - **[TT](https://github.com/tunedtensor/TT)** is an open-source command-line tool for fine-tuning and evaluating models on your own hardware. [Try it on a laptop](https://tunedtensor.com/docs/decision-models) by teaching a model which emails need a reply, then compare its decisions with the original model’s.
