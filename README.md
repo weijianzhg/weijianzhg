@@ -14,7 +14,9 @@ I write [Notes from Zero](https://notesfromzero.substack.com/) about technology 
 
   Install with `npm install -g --ignore-scripts @tuned-tensor/cli` · [Setup guide](https://tunedtensor.com/docs/cli)
 
-## [Tidal](https://github.com/weijianzhg/tidal)
+## Game
+
+### [Tidal](https://github.com/weijianzhg/tidal)
 
 Take a shrimp boat out to watch humpbacks or try Storm Run. You have 100 seconds to get your catch back to South Quay. **[Play free on itch.io](https://notesfromzero.itch.io/tidal)**
 
@@ -26,11 +28,6 @@ Take a shrimp boat out to watch humpbacks or try Storm Run. You have 100 seconds
 </a>
 
 [Download for offline play](https://github.com/weijianzhg/tidal/releases/latest/download/Tidal.html) · [Full Storm Run video with sound (18s, MP4)](https://github.com/weijianzhg/tidal/releases/download/v1.2.0/Tidal-Storm-Run.mp4) · [Latest release](https://github.com/weijianzhg/tidal/releases/latest)
-
-## Try in your browser
-
-- **[Still Here](https://still-here-delta.vercel.app/)** counts the days you’ve lived and gives you a place to write about today. [Code](https://github.com/weijianzhg/still-here)
-- **[Latticework of Mental Models](https://weijian.ai/lattice-graph.html)** is a map of my essays. Click a dot to read about game theory, entropy or compound interest. [Code](https://github.com/weijianzhg/idea-lattice)
 
 ## Reading and research
 
@@ -60,4 +57,4 @@ Take a shrimp boat out to watch humpbacks or try Storm Run. You have 100 seconds
 
 </details>
 
-[My website](https://weijian.ai/) · [Notes from Zero](https://notesfromzero.substack.com/)
+[My website](https://weijian.ai/)
