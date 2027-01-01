@@ -4,6 +4,8 @@ I’m an AI engineering manager at Marex in London. I have a PhD in applied math
 
 I write [Run the Thesis](https://runthethesis.substack.com/) on Substack, where I test investors’ assumptions about what AI can do and what it costs.
 
+I also write [Notes from Zero](https://notesfromzero.substack.com/).
+
 ## Market research
 
 - **[EdgeForager](https://github.com/weijianzhg/edgeforager)** is an open-source AI agent that watches markets and alerts you on Telegram when a move matches your rules. Each research card shows the evidence, the strongest counterargument and what to check next.
