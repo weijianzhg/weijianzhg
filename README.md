@@ -2,9 +2,7 @@
 
 I’m an AI engineering manager at Marex in London. I have a PhD in applied maths.
 
-I write [Run the Thesis](https://runthethesis.substack.com/) on Substack, where I test investors’ assumptions about what AI can do and what it costs.
-
-I also write [Notes from Zero](https://notesfromzero.substack.com/).
+I write [Notes from Zero](https://notesfromzero.substack.com/) about technology and AI, and [Run the Thesis](https://runthethesis.substack.com/) about markets and investing insights.
 
 ## Market research
 
