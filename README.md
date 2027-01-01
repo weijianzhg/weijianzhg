@@ -1,18 +1,24 @@
 # Weijian Zhang
 
-I’m an AI engineering manager at Marex in London. I have a PhD in applied maths.
+I’m an AI engineering manager at Marex in London, with a PhD in applied mathematics. I build AI for financial services and maintain open-source tools for market research and model training.
 
-I write [Notes from Zero](https://notesfromzero.substack.com/) about technology and AI, and [Run the Thesis](https://runthethesis.substack.com/) about markets and investing insights.
+I write [Notes from Zero](https://notesfromzero.substack.com/) about technology and AI, and [Run the Thesis](https://runthethesis.substack.com/) about markets and investing.
+
+I also write [Latticework of Models](https://latticeworkofmodels.substack.com/) about mental models for decision-making.
 
 ## Market research
 
 - **[EdgeForager](https://github.com/weijianzhg/edgeforager)** is an open-source AI agent that watches markets and alerts you on Telegram when a move matches your rules. Each research card shows the evidence, the strongest counterargument and what to check next.
+
+  [Offline demo](https://github.com/weijianzhg/edgeforager#try-the-offline-demo) · [Contributing guide](https://github.com/weijianzhg/edgeforager/blob/main/CONTRIBUTING.md) · [Good first issues](https://github.com/weijianzhg/edgeforager/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)
 
 ## Model training
 
 - **[TT](https://github.com/tunedtensor/TT)** is an open-source command-line tool for fine-tuning and evaluating models on your own hardware. [Try it on a laptop](https://tunedtensor.com/docs/decision-models) by teaching a model which emails need a reply, then compare its decisions with the original model’s.
 
   Install with `npm install -g --ignore-scripts @tuned-tensor/cli` · [Setup guide](https://tunedtensor.com/docs/cli)
+
+  [Case study](https://notesfromzero.substack.com/p/dont-drive-a-ferrari-to-buy-milk) · [Contributing guide](https://github.com/tunedtensor/TT/blob/main/CONTRIBUTING.md) · [Good first issues](https://github.com/tunedtensor/TT/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)
 
 ## Game
 
